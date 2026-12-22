@@ -1,0 +1,129 @@
+/* Regalos y cupones para WooCommerce — estilos del panel de administración.
+   Usa componentes nativos de WordPress (tablas, cajas, botones) con un
+   acabado propio: sin dependencias de compilación, ligero y compatible
+   con cualquier hosting. */
+
+:root {
+	--mdwgr-teal: #0e6b62;
+	--mdwgr-teal-dark: #0a4f48;
+	--mdwgr-ink: #17181c;
+	--mdwgr-muted: #5f636b;
+	--mdwgr-line: #e4e2dc;
+	--mdwgr-bg: #f4f3ef;
+	--mdwgr-card: #ffffff;
+}
+
+.mdwgr-wrap {
+	max-width: 1280px;
+	margin-top: 20px;
+}
+
+.mdwgr-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-bottom: 20px;
+	flex-wrap: wrap;
+}
+
+.mdwgr-header h1 {
+	font-size: 24px;
+	margin: 0;
+}
+
+.mdwgr-header .description {
+	margin: 4px 0 0;
+	color: var(--mdwgr-muted);
+}
+
+.mdwgr-tabs {
+	display: flex;
+	gap: 4px;
+	margin: 0 0 20px;
+	border-bottom: 1px solid var(--mdwgr-line);
+}
+
+.mdwgr-tabs a {
+	display: inline-block;
+	padding: 10px 16px;
+	text-decoration: none;
+	color: var(--mdwgr-muted);
+	font-weight: 600;
+	border-bottom: 2px solid transparent;
+}
+
+.mdwgr-tabs a.active,
+.mdwgr-tabs a:hover {
+	color: var(--mdwgr-ink);
+	border-bottom-color: var(--mdwgr-teal);
+}
+
+.mdwgr-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 14px;
+	margin-bottom: 24px;
+}
+
+.mdwgr-card {
+	background: var(--mdwgr-card);
+	border: 1px solid var(--mdwgr-line);
+	border-radius: 10px;
+	padding: 16px 18px;
+}
+
+.mdwgr-card .mdwgr-card-label {
+	display: block;
+	font-size: 12.5px;
+	font-weight: 600;
+	color: var(--mdwgr-muted);
+	margin-bottom: 6px;
+}
+
+.mdwgr-card .mdwgr-card-value {
+	font-size: 26px;
+	font-weight: 700;
+	color: var(--mdwgr-ink);
+}
+
+.mdwgr-card.mdwgr-card-highlight {
+	background: var(--mdwgr-teal);
+	border-color: var(--mdwgr-teal);
+}
+.mdwgr-card.mdwgr-card-highlight .mdwgr-card-label,
+.mdwgr-card.mdwgr-card-highlight .mdwgr-card-value {
+	color: #fff;
+}
+
+.mdwgr-panel {
+	background: var(--mdwgr-card);
+	border: 1px solid var(--mdwgr-line);
+	border-radius: 10px;
+	overflow: hidden;
+	margin-bottom: 20px;
+}
+
+.mdwgr-panel table.widefat {
+	border: 0;
+}
+
+.mdwgr-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+.mdwgr-badge-green { background: #dcfce7; color: #166534; }
+.mdwgr-badge-gray  { background: #efede8; color: #4a4d55; }
+.mdwgr-badge-amber { background: #fef3c7; color: #92400e; }
+
+.mdwgr-toolbar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 16px;
+	flex-wrap: wrap;
+}
+
+.mdwgr-toolbar .spacer { flex-grow: 1; }

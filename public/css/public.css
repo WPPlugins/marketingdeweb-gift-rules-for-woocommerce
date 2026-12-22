@@ -1,0 +1,59 @@
+/* Theme-controlled colours; custom properties also allow per-site overrides. */
+.mdwgr-promotion-panel,
+.mdwgr-progress-bar,
+.mdwgr-gift-chooser {
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+    --mdwgr-accent: var(--primary_color, var(--wp--preset--color--primary, currentColor));
+}
+.mdwgr-progress-bar,
+.mdwgr-gift-chooser {
+    box-sizing: border-box;
+    margin: 0 0 1rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid currentColor;
+    border-color: color-mix(in srgb, currentColor 18%, transparent);
+    border-radius: .35rem;
+    background: transparent;
+    background: color-mix(in srgb, currentColor 4%, transparent);
+}
+.mdwgr-progress-bar p {
+    margin: 0 0 .75rem;
+    font: inherit;
+    color: inherit;
+}
+.mdwgr-progress-bar progress {
+    display: block;
+    appearance: none;
+    -webkit-appearance: none;
+    box-sizing: border-box;
+    width: 100%;
+    height: .5rem;
+    border: 0;
+    border-radius: 999px;
+    overflow: hidden;
+    color: var(--mdwgr-accent);
+    accent-color: var(--mdwgr-accent);
+    background: transparent;
+    background: color-mix(in srgb, currentColor 15%, transparent);
+}
+.mdwgr-progress-bar progress::-webkit-progress-bar {
+    background: transparent;
+    background: color-mix(in srgb, currentColor 15%, transparent);
+    border-radius: 999px;
+}
+.mdwgr-progress-bar progress::-webkit-progress-value {
+    background: var(--mdwgr-accent);
+    border-radius: 999px;
+}
+.mdwgr-progress-bar progress::-moz-progress-bar {
+    background: var(--mdwgr-accent);
+    border-radius: 999px;
+}
+.mdwgr-gift-price { font-weight: 600; color: inherit; }
+.mdwgr-gift-chooser fieldset { border: 0; padding: 0; margin: 0; }
+.mdwgr-gift-chooser legend { font: inherit; font-weight: 600; color: inherit; margin-bottom: .5rem; }
+.mdwgr-gift-chooser label { display: block; margin-bottom: .5rem; font: inherit; color: inherit; }
+.mdwgr-stock-notice { font: inherit; color: inherit; padding: .75rem; border-left: 3px solid currentColor; }
